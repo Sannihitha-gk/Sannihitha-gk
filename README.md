@@ -22,7 +22,8 @@ sannihitha = {
     "education"  : "B.Tech CSE — 2025 Graduate",
     "stack"      : ["Python", "Django", "React.js", "MySQL", "REST APIs"],
     "interests"  : ["Full-Stack Development", "Artificial Intelligence", "Machine Learning", "System Design"],
-    "currently"  : "Building TasteHaven 🍔, exploring AI & sharpening DSA",
+    "built"      : "AI Customer Support Agent 🤖 using Django, React, LangChain & Gemini",
+    "currently"  : "Sharpening DSA and exploring Generative AI",
     "contact"    : "sannihithag1@gmail.com"
 }
 ```
@@ -63,6 +64,23 @@ sannihitha = {
 
 <table>
   <tr>
+      <td width="50%" valign="top">
+      <h3>🤖 AI Customer Support & Analytics Agent</h3>
+      <p>Answers customer questions from a custom knowledge base, logs them as tickets and flags unanswered ones for human review.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+      </p>
+      <ul>
+        <li>RAG pipeline with LangChain and Gemini</li>
+        <li>3 REST APIs with ticket logging</li>
+        <li>React dashboard with 4 support metrics</li>
+      </ul>
+      <a href="https://github.com/Sannihitha-gk/AI-Powered-Customer-Support-Agent"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github"/></a>
+    </td>
     <td width="50%" valign="top">
       <h3>🍔 TasteHaven — Food Delivery App</h3>
       <p>Full-stack food ordering platform with real-time order management, authentication, and a dark glassmorphism UI.</p>
